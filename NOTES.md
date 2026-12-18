@@ -4,8 +4,8 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A |RAKOTONIRINA Aurore| ETU4707 | |
+| Étudiant B | RAKOTONANAHARY Andry| ETU4732 | |
 
 Adresse du dépôt public : 
 
